@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/estudiantesFragment">
+
+    <fragment
+        android:id="@+id/estudiantesFragment"
+        android:name="com.example.appprimerparcial.ui.EstudiantesFragment"
+        android:label="Estudiantes" />
+    <fragment
+        android:id="@+id/materiasFragment"
+        android:name="com.example.appprimerparcial.ui.MateriasFragment"
+        android:label="Materias" />
+    <fragment
+        android:id="@+id/inscripcionesFragment"
+        android:name="com.example.appprimerparcial.ui.InscripcionesFragment"
+        android:label="Inscripciones" />
+    <fragment
+        android:id="@+id/calificacionesFragment"
+        android:name="com.example.appprimerparcial.ui.CalificacionesFragment"
+        android:label="Calificaciones" />
+</navigation>
+

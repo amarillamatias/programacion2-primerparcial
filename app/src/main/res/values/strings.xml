@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AppPrimerParcial</string>
+    <string name="nav_estudiantes">Estudiantes</string>
+    <string name="nav_materias">Materias</string>
+    <string name="nav_inscripciones">Inscripciones</string>
+    <string name="nav_calificaciones">Calificaciones</string>
+</resources>

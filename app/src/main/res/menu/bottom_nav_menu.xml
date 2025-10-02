@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_estudiantes"
+        android:icon="@drawable/ic_estudiantes"
+        android:title="@string/nav_estudiantes" />
+    <item
+        android:id="@+id/nav_materias"
+        android:icon="@drawable/ic_materias"
+        android:title="@string/nav_materias" />
+    <item
+        android:id="@+id/nav_inscripciones"
+        android:icon="@drawable/ic_inscripciones"
+        android:title="@string/nav_inscripciones" />
+    <item
+        android:id="@+id/nav_calificaciones"
+        android:icon="@drawable/ic_calificaciones"
+        android:title="@string/nav_calificaciones" />
+</menu>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="63dp"
+        android:background="#000000"
+        android:gravity="center"
+        android:text="Gestión de Estudiantes"
+        android:textColor="#FFFDFD"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="52dp" />
+
+    <Button
+        android:id="@+id/btnCrud"
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:text="CRUD de Estudiantes"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="#FFFDFD"
+        android:layout_margin="16dp" />
+
+    <Button
+        android:id="@+id/btnVisualizar"
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:text="Visualizar Estudiantes"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:background="#FFFDFD"
+        android:layout_margin="16dp" />
+
+</LinearLayout>
